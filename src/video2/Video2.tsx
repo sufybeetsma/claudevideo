@@ -30,8 +30,8 @@ export const Video2: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
     {/* From clip 4 she is framed lower, so captions sit above her head there instead of over her face */}
     <Captions pages={captions.pages as CaptionPage[]} topFor={(clip) => (clip >= 4 ? 730 : 1170)} calm quietAt={graphicOn} />
     {SFX2.map((s, i) => (
-      <Sequence key={i} from={Math.max(0, s.frame)} durationInFrames={60} name={`sfx ${s.file}`}>
-        <Audio src={staticFile(`sfx/${s.file}.wav`)} volume={s.volume * 0.75} />
+      <Sequence key={i} from={Math.max(0, s.frame)} durationInFrames={130} name={`sfx ${s.file}`}>
+        <Audio src={staticFile(`sfx2/${s.file}.wav`)} volume={s.volume} />
       </Sequence>
     ))}
     {/* Background music bed under the voice, fading out over the last 1.5s */}
