@@ -16,12 +16,20 @@ const PUNCHES: {frame: number; amount: number}[] = [
   {frame: at(12, 'dm'), amount: 0.08},
 ];
 
-const ARoll: React.FC<{src: string; from: number; dur: number; zoom: number}> = ({src, from, dur, zoom}) => {
+export type Punch = {frame: number; amount: number};
+
+export const ARoll: React.FC<{src: string; from: number; dur: number; zoom: number; punches?: Punch[]}> = ({
+  src,
+  from,
+  dur,
+  zoom,
+  punches = PUNCHES,
+}) => {
   const frame = useCurrentFrame(); // local to the Sequence
   const {fps} = useVideoConfig();
   const abs = frame + from;
   let scale = zoom + 0.04 * (frame / dur); // slow push-in
-  for (const p of PUNCHES) {
+  for (const p of punches) {
     if (p.frame >= from && p.frame < from + dur && abs >= p.frame) {
       scale += p.amount * spring({frame: abs - p.frame, fps, config: {damping: 16, stiffness: 200}});
     }
@@ -64,7 +72,7 @@ const BRoll: React.FC<{src: string; dur: number}> = ({src, dur}) => {
 };
 
 /** Hard-cut flash between A-roll clips. */
-const CutFlash: React.FC = () => {
+export const CutFlash: React.FC = () => {
   const frame = useCurrentFrame();
   return <AbsoluteFill style={{background: '#F3F0EC', opacity: interpolate(frame, [0, 3], [0.18, 0], {extrapolateRight: 'clamp'})}} />;
 };

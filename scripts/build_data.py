@@ -1,24 +1,32 @@
-"""Builds src/data/timeline.json and src/data/captions.json from edit.json + transcript.raw.json.
+"""Builds timeline.json and captions.json from an edit.json + its Whisper transcript.
+
+Usage: python3 scripts/build_data.py [path/to/edit.json]   (default: scripts/edit.json, "video 1")
+An edit.json may set "transcript", "data_dir", "clips_prefix" and "transcript_txt" (repo-relative);
+each A-roll clip may set "tx" (which transcript entry it uses) when two clips share one source take.
 
 Word timestamps from Whisper are relative to each raw clip; they are corrected,
 shifted by the trim point and laid onto the final edit timeline.
 """
-import json, os, re
+import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-edit = json.load(open(f"{ROOT}/scripts/edit.json"))
-raw = json.load(open(f"{ROOT}/scripts/transcript.raw.json"))
+EDIT_PATH = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else f"{ROOT}/scripts/edit.json"
+edit = json.load(open(EDIT_PATH))
+raw = json.load(open(os.path.join(ROOT, edit.get("transcript", "scripts/transcript.raw.json"))))
+DATA_DIR = os.path.join(ROOT, edit.get("data_dir", "src/data"))
+CLIPS_PREFIX = edit.get("clips_prefix", "clips/")
+TXT = os.path.join(ROOT, edit.get("transcript_txt", "transcript.txt"))
 FPS = edit["fps"]
 
 # Words rendered in the accent colour in captions
 KEYWORDS = {"three", "3", "numbers", "hdb", "equity", "condo", "cpf", "refund", "monthly",
             "buffer", "exit", "worthwhile", "upgrade", "upgrading", "harder", "home", "properties",
-            "first", "second", "third", "comfortable", "growth", "job", "usable"}
+            "first", "second", "third", "comfortable", "growth", "job", "usable"} | set(edit.get("keywords", []))
 
 timeline, words_out = [], []
 t = 0
 for clip in edit["aroll"]:
-    cid = str(clip["id"])
+    cid = str(clip.get("tx", clip["id"]))
     cuts = [c for c in clip.get("cuts", [])]
     removed = sum(b - a for a, b in cuts)
 
@@ -33,12 +41,12 @@ for clip in edit["aroll"]:
 
     dur_f = round((clip["out"] - clip["in"] - removed) * FPS)
     start_f = t
-    timeline.append({"id": clip["id"], "src": f"clips/a{clip['id']}.mp4", "from": start_f,
+    timeline.append({"id": clip["id"], "src": f"{CLIPS_PREFIX}a{clip['id']}.mp4", "from": start_f,
                      "dur": dur_f, "zoom": clip["zoom"], "voiceover": clip.get("voiceover", False)})
     words = [dict(w) for w in raw[cid]["words"]]
     for w, (ws, we) in zip(words, edit.get("word_times", {}).get(cid, [])):
         w["s"], w["e"] = ws, we
-    corr = edit["corrections"].get(cid, {})
+    corr = edit.get("corrections", {}).get(cid, {})
     fixed = []
     for i, w in enumerate(words):
         txt = corr.get(str(i), w["w"])
@@ -49,6 +57,7 @@ for clip in edit["aroll"]:
         span = (w["e"] - w["s"]) / len(parts)
         for k, p in enumerate(parts):
             fixed.append({"w": p, "s": w["s"] + k * span, "e": w["s"] + (k + 1) * span})
+    fixed = [w for w in fixed if w["e"] > clip["in"] + 0.02 and w["s"] < clip["out"] - 0.02]  # words in this trim only
     for i, w in enumerate(fixed):
         s = to_clip(w["s"])
         e = to_clip(w["e"])
@@ -59,12 +68,12 @@ for clip in edit["aroll"]:
     t += dur_f
 
 # B-roll laid over the voiceover clip
-vo = next(c for c in timeline if c["voiceover"])
+vo = next((c for c in timeline if c["voiceover"]), {"from": 0})
 bt, broll = vo["from"], []
-for b in edit["broll"]:
+for b in edit.get("broll", []):
     d = round(b["dur"] * FPS)
     d = min(d, vo["from"] + vo["dur"] - bt)
-    broll.append({"src": f"clips/{b['id']}.mp4", "from": bt, "dur": d})
+    broll.append({"src": f"{CLIPS_PREFIX}{b['id']}.mp4", "from": bt, "dur": d})
     bt += d
 
 # Group words into short caption pages (max 3 words, break on punctuation / clip change)
@@ -81,9 +90,9 @@ for k, p in enumerate(pages):
     end = min(nxt, p[-1]["end"] + 12)
     cap_pages.append({"start": p[0]["start"], "end": end, "words": p})
 
-os.makedirs(f"{ROOT}/src/data", exist_ok=True)
-json.dump({"fps": FPS, "total": t, "aroll": timeline, "broll": broll}, open(f"{ROOT}/src/data/timeline.json", "w"), indent=1)
-json.dump({"words": words_out, "pages": cap_pages}, open(f"{ROOT}/src/data/captions.json", "w"), indent=1)
-open(f"{ROOT}/transcript.txt", "w").write(
+os.makedirs(DATA_DIR, exist_ok=True)
+json.dump({"fps": FPS, "total": t, "aroll": timeline, "broll": broll}, open(f"{DATA_DIR}/timeline.json", "w"), indent=1)
+json.dump({"words": words_out, "pages": cap_pages}, open(f"{DATA_DIR}/captions.json", "w"), indent=1)
+open(TXT, "w").write(
     "\n".join(" ".join(w["text"] for w in words_out if w["clip"] == c["id"]) for c in timeline) + "\n")
 print("total frames", t, "=", t / FPS, "s;", len(cap_pages), "caption pages")

@@ -2,6 +2,8 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {Main} from './Main';
 import timeline from './data/timeline.json';
+import timeline2 from './video2/data/timeline.json';
+import {Video2} from './video2/Video2';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => (
@@ -25,5 +27,8 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={{showSafeZone: true}}
     />
+    {/* Video 2: "My clients pick the last home first" */}
+    <Composition id="Video2" component={Video2} durationInFrames={timeline2.total} fps={timeline2.fps} width={1080} height={1920} defaultProps={{showSafeZone: false}} />
+    <Composition id="Video2SafeZone" component={Video2} durationInFrames={timeline2.total} fps={timeline2.fps} width={1080} height={1920} defaultProps={{showSafeZone: true}} />
   </>
 );

@@ -64,3 +64,18 @@ npx --yes hyperframes@0.9.29 render -o "renders/video 1 edited.mp4" --quality de
 ```
 
 Edit `scripts/build_hyperframes.py`, not the generated `index.html`.
+
+## Video 2: "My clients pick the last home first"
+
+A 38s reel built from 9 takes in the same Remotion project (composition `Video2`; `Video2SafeZone` shows the
+IG/TikTok UI areas). Its edit decisions live in `videos/video2/edit.json`, with the Whisper output in
+`videos/video2/transcript.raw.json` and the corrected transcript in `videos/video2/transcript.txt`. The hook stitches
+two takes: the wide one says "Most people pick the next home," and the close one "but my clients pick the last home first."
+
+```bash
+scripts/prep.sh "<folder with the 9 clips named 1.mov … 9.mov in time order>" videos/video2/edit.json
+python3 scripts/build_data.py videos/video2/edit.json
+npx remotion render src/index.ts Video2 out/v2/master.mp4
+```
+
+From clip 4 she is framed lower, so captions sit above her head for those clips instead of over her face.

@@ -1,0 +1,2678 @@
+{
+ "words": [
+  {
+   "clip": 1,
+   "i": 0,
+   "text": "Most",
+   "start": 0,
+   "end": 11,
+   "key": false
+  },
+  {
+   "clip": 1,
+   "i": 1,
+   "text": "people",
+   "start": 11,
+   "end": 20,
+   "key": false
+  },
+  {
+   "clip": 1,
+   "i": 2,
+   "text": "pick",
+   "start": 20,
+   "end": 29,
+   "key": false
+  },
+  {
+   "clip": 1,
+   "i": 3,
+   "text": "the",
+   "start": 29,
+   "end": 44,
+   "key": false
+  },
+  {
+   "clip": 1,
+   "i": 4,
+   "text": "next",
+   "start": 44,
+   "end": 50,
+   "key": true
+  },
+  {
+   "clip": 1,
+   "i": 5,
+   "text": "home,",
+   "start": 50,
+   "end": 58,
+   "key": true
+  },
+  {
+   "clip": 2,
+   "i": 0,
+   "text": "but",
+   "start": 61,
+   "end": 69,
+   "key": false
+  },
+  {
+   "clip": 2,
+   "i": 1,
+   "text": "my",
+   "start": 69,
+   "end": 75,
+   "key": false
+  },
+  {
+   "clip": 2,
+   "i": 2,
+   "text": "clients",
+   "start": 75,
+   "end": 87,
+   "key": false
+  },
+  {
+   "clip": 2,
+   "i": 3,
+   "text": "pick",
+   "start": 87,
+   "end": 96,
+   "key": false
+  },
+  {
+   "clip": 2,
+   "i": 4,
+   "text": "the",
+   "start": 96,
+   "end": 102,
+   "key": false
+  },
+  {
+   "clip": 2,
+   "i": 5,
+   "text": "last",
+   "start": 102,
+   "end": 112,
+   "key": true
+  },
+  {
+   "clip": 2,
+   "i": 6,
+   "text": "home",
+   "start": 112,
+   "end": 121,
+   "key": true
+  },
+  {
+   "clip": 2,
+   "i": 7,
+   "text": "first.",
+   "start": 121,
+   "end": 131,
+   "key": true
+  },
+  {
+   "clip": 3,
+   "i": 0,
+   "text": "Stay",
+   "start": 140,
+   "end": 151,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 1,
+   "text": "till",
+   "start": 151,
+   "end": 156,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 2,
+   "text": "the",
+   "start": 156,
+   "end": 160,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 3,
+   "text": "end",
+   "start": 160,
+   "end": 165,
+   "key": true
+  },
+  {
+   "clip": 3,
+   "i": 4,
+   "text": "for",
+   "start": 165,
+   "end": 170,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 5,
+   "text": "that",
+   "start": 170,
+   "end": 173,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 6,
+   "text": "one",
+   "start": 173,
+   "end": 177,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 7,
+   "text": "question",
+   "start": 177,
+   "end": 191,
+   "key": true
+  },
+  {
+   "clip": 3,
+   "i": 8,
+   "text": "that",
+   "start": 191,
+   "end": 198,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 9,
+   "text": "tells",
+   "start": 198,
+   "end": 204,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 10,
+   "text": "you",
+   "start": 204,
+   "end": 209,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 11,
+   "text": "how",
+   "start": 209,
+   "end": 212,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 12,
+   "text": "many",
+   "start": 212,
+   "end": 218,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 13,
+   "text": "moves",
+   "start": 218,
+   "end": 231,
+   "key": true
+  },
+  {
+   "clip": 3,
+   "i": 14,
+   "text": "you",
+   "start": 231,
+   "end": 241,
+   "key": false
+  },
+  {
+   "clip": 3,
+   "i": 15,
+   "text": "need.",
+   "start": 241,
+   "end": 248,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 0,
+   "text": "So",
+   "start": 253,
+   "end": 256,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 1,
+   "text": "my",
+   "start": 256,
+   "end": 260,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 2,
+   "text": "client",
+   "start": 260,
+   "end": 264,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 3,
+   "text": "came",
+   "start": 264,
+   "end": 271,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 4,
+   "text": "to",
+   "start": 271,
+   "end": 275,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 5,
+   "text": "me",
+   "start": 275,
+   "end": 278,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 6,
+   "text": "wanting",
+   "start": 278,
+   "end": 286,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 7,
+   "text": "more",
+   "start": 286,
+   "end": 300,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 8,
+   "text": "space.",
+   "start": 300,
+   "end": 309,
+   "key": true
+  },
+  {
+   "clip": 4,
+   "i": 9,
+   "text": "4-room",
+   "start": 309,
+   "end": 327,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 10,
+   "text": "to",
+   "start": 327,
+   "end": 330,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 11,
+   "text": "5-room.",
+   "start": 330,
+   "end": 341,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 12,
+   "text": "Pretty",
+   "start": 348,
+   "end": 352,
+   "key": false
+  },
+  {
+   "clip": 4,
+   "i": 13,
+   "text": "simple,",
+   "start": 352,
+   "end": 361,
+   "key": true
+  },
+  {
+   "clip": 4,
+   "i": 14,
+   "text": "right?",
+   "start": 365,
+   "end": 371,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 0,
+   "text": "Not",
+   "start": 376,
+   "end": 389,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 1,
+   "text": "quite.",
+   "start": 389,
+   "end": 397,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 2,
+   "text": "Well,",
+   "start": 402,
+   "end": 407,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 3,
+   "text": "we",
+   "start": 409,
+   "end": 412,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 4,
+   "text": "started",
+   "start": 411,
+   "end": 419,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 5,
+   "text": "with",
+   "start": 419,
+   "end": 425,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 6,
+   "text": "where",
+   "start": 425,
+   "end": 436,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 7,
+   "text": "they",
+   "start": 436,
+   "end": 440,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 8,
+   "text": "wanted",
+   "start": 440,
+   "end": 445,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 9,
+   "text": "to",
+   "start": 445,
+   "end": 450,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 10,
+   "text": "end",
+   "start": 450,
+   "end": 456,
+   "key": true
+  },
+  {
+   "clip": 5,
+   "i": 11,
+   "text": "up",
+   "start": 456,
+   "end": 461,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 12,
+   "text": "and",
+   "start": 461,
+   "end": 467,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 13,
+   "text": "that",
+   "start": 467,
+   "end": 476,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 14,
+   "text": "told",
+   "start": 476,
+   "end": 483,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 15,
+   "text": "us",
+   "start": 483,
+   "end": 490,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 16,
+   "text": "that",
+   "start": 490,
+   "end": 497,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 17,
+   "text": "this",
+   "start": 497,
+   "end": 505,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 18,
+   "text": "wasn't",
+   "start": 505,
+   "end": 515,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 19,
+   "text": "the",
+   "start": 515,
+   "end": 518,
+   "key": false
+  },
+  {
+   "clip": 5,
+   "i": 20,
+   "text": "last",
+   "start": 518,
+   "end": 525,
+   "key": true
+  },
+  {
+   "clip": 5,
+   "i": 21,
+   "text": "move.",
+   "start": 525,
+   "end": 532,
+   "key": true
+  },
+  {
+   "clip": 6,
+   "i": 0,
+   "text": "So",
+   "start": 535,
+   "end": 539,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 1,
+   "text": "the",
+   "start": 539,
+   "end": 544,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 2,
+   "text": "5-room",
+   "start": 544,
+   "end": 556,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 3,
+   "text": "had",
+   "start": 556,
+   "end": 563,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 4,
+   "text": "one",
+   "start": 563,
+   "end": 569,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 5,
+   "text": "job.",
+   "start": 569,
+   "end": 575,
+   "key": true
+  },
+  {
+   "clip": 6,
+   "i": 6,
+   "text": "Don't",
+   "start": 580,
+   "end": 586,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 7,
+   "text": "block",
+   "start": 586,
+   "end": 593,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 8,
+   "text": "the",
+   "start": 593,
+   "end": 604,
+   "key": false
+  },
+  {
+   "clip": 6,
+   "i": 9,
+   "text": "next",
+   "start": 604,
+   "end": 611,
+   "key": true
+  },
+  {
+   "clip": 6,
+   "i": 10,
+   "text": "move.",
+   "start": 611,
+   "end": 618,
+   "key": true
+  },
+  {
+   "clip": 7,
+   "i": 0,
+   "text": "We",
+   "start": 631,
+   "end": 636,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 1,
+   "text": "took",
+   "start": 636,
+   "end": 639,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 2,
+   "text": "a",
+   "start": 639,
+   "end": 642,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 3,
+   "text": "bank",
+   "start": 641,
+   "end": 647,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 4,
+   "text": "loan",
+   "start": 647,
+   "end": 653,
+   "key": true
+  },
+  {
+   "clip": 7,
+   "i": 5,
+   "text": "so",
+   "start": 653,
+   "end": 659,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 6,
+   "text": "they",
+   "start": 659,
+   "end": 662,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 7,
+   "text": "kept",
+   "start": 662,
+   "end": 671,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 8,
+   "text": "more",
+   "start": 671,
+   "end": 677,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 9,
+   "text": "cash",
+   "start": 677,
+   "end": 687,
+   "key": true
+  },
+  {
+   "clip": 7,
+   "i": 10,
+   "text": "and",
+   "start": 687,
+   "end": 701,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 11,
+   "text": "chose",
+   "start": 701,
+   "end": 711,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 12,
+   "text": "a",
+   "start": 711,
+   "end": 717,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 13,
+   "text": "flat",
+   "start": 717,
+   "end": 721,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 14,
+   "text": "that",
+   "start": 721,
+   "end": 726,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 15,
+   "text": "could",
+   "start": 726,
+   "end": 729,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 16,
+   "text": "still",
+   "start": 729,
+   "end": 737,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 17,
+   "text": "sell",
+   "start": 737,
+   "end": 744,
+   "key": true
+  },
+  {
+   "clip": 7,
+   "i": 18,
+   "text": "well",
+   "start": 744,
+   "end": 751,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 19,
+   "text": "when",
+   "start": 751,
+   "end": 756,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 20,
+   "text": "it's",
+   "start": 756,
+   "end": 760,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 21,
+   "text": "time",
+   "start": 760,
+   "end": 766,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 22,
+   "text": "to",
+   "start": 766,
+   "end": 773,
+   "key": false
+  },
+  {
+   "clip": 7,
+   "i": 23,
+   "text": "move",
+   "start": 773,
+   "end": 779,
+   "key": true
+  },
+  {
+   "clip": 7,
+   "i": 24,
+   "text": "again.",
+   "start": 779,
+   "end": 787,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 0,
+   "text": "But",
+   "start": 791,
+   "end": 796,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 1,
+   "text": "my",
+   "start": 796,
+   "end": 801,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 2,
+   "text": "clients",
+   "start": 801,
+   "end": 809,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 3,
+   "text": "ask,",
+   "start": 809,
+   "end": 819,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 4,
+   "text": "will",
+   "start": 826,
+   "end": 829,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 5,
+   "text": "this",
+   "start": 829,
+   "end": 839,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 6,
+   "text": "home",
+   "start": 839,
+   "end": 846,
+   "key": true
+  },
+  {
+   "clip": 8,
+   "i": 7,
+   "text": "still",
+   "start": 846,
+   "end": 852,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 8,
+   "text": "work",
+   "start": 852,
+   "end": 863,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 9,
+   "text": "for",
+   "start": 863,
+   "end": 873,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 10,
+   "text": "my",
+   "start": 873,
+   "end": 878,
+   "key": false
+  },
+  {
+   "clip": 8,
+   "i": 11,
+   "text": "next",
+   "start": 878,
+   "end": 883,
+   "key": true
+  },
+  {
+   "clip": 8,
+   "i": 12,
+   "text": "move?",
+   "start": 883,
+   "end": 892,
+   "key": true
+  },
+  {
+   "clip": 9,
+   "i": 0,
+   "text": "So",
+   "start": 896,
+   "end": 912,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 1,
+   "text": "how",
+   "start": 912,
+   "end": 916,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 2,
+   "text": "many",
+   "start": 916,
+   "end": 919,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 3,
+   "text": "moves",
+   "start": 919,
+   "end": 930,
+   "key": true
+  },
+  {
+   "clip": 9,
+   "i": 4,
+   "text": "are",
+   "start": 930,
+   "end": 935,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 5,
+   "text": "between",
+   "start": 935,
+   "end": 941,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 6,
+   "text": "you",
+   "start": 941,
+   "end": 953,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 7,
+   "text": "and",
+   "start": 953,
+   "end": 962,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 8,
+   "text": "where",
+   "start": 962,
+   "end": 968,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 9,
+   "text": "you",
+   "start": 968,
+   "end": 979,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 10,
+   "text": "want",
+   "start": 979,
+   "end": 985,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 11,
+   "text": "to",
+   "start": 985,
+   "end": 988,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 12,
+   "text": "end",
+   "start": 988,
+   "end": 991,
+   "key": true
+  },
+  {
+   "clip": 9,
+   "i": 13,
+   "text": "up?",
+   "start": 991,
+   "end": 997,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 14,
+   "text": "If",
+   "start": 1001,
+   "end": 1004,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 15,
+   "text": "you",
+   "start": 1003,
+   "end": 1006,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 16,
+   "text": "can't",
+   "start": 1006,
+   "end": 1018,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 17,
+   "text": "answer",
+   "start": 1018,
+   "end": 1023,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 18,
+   "text": "that,",
+   "start": 1023,
+   "end": 1031,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 19,
+   "text": "then",
+   "start": 1035,
+   "end": 1048,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 20,
+   "text": "don't",
+   "start": 1048,
+   "end": 1058,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 21,
+   "text": "move",
+   "start": 1058,
+   "end": 1067,
+   "key": true
+  },
+  {
+   "clip": 9,
+   "i": 22,
+   "text": "yet.",
+   "start": 1067,
+   "end": 1076,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 23,
+   "text": "DM",
+   "start": 1088,
+   "end": 1096,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 24,
+   "text": "me",
+   "start": 1096,
+   "end": 1101,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 25,
+   "text": "\"END\"",
+   "start": 1101,
+   "end": 1106,
+   "key": true
+  },
+  {
+   "clip": 9,
+   "i": 26,
+   "text": "and",
+   "start": 1106,
+   "end": 1118,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 27,
+   "text": "let's",
+   "start": 1118,
+   "end": 1126,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 28,
+   "text": "map",
+   "start": 1126,
+   "end": 1130,
+   "key": false
+  },
+  {
+   "clip": 9,
+   "i": 29,
+   "text": "yours.",
+   "start": 1130,
+   "end": 1137,
+   "key": false
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 29,
+   "words": [
+    {
+     "clip": 1,
+     "i": 0,
+     "text": "Most",
+     "start": 0,
+     "end": 11,
+     "key": false
+    },
+    {
+     "clip": 1,
+     "i": 1,
+     "text": "people",
+     "start": 11,
+     "end": 20,
+     "key": false
+    },
+    {
+     "clip": 1,
+     "i": 2,
+     "text": "pick",
+     "start": 20,
+     "end": 29,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 29,
+   "end": 61,
+   "words": [
+    {
+     "clip": 1,
+     "i": 3,
+     "text": "the",
+     "start": 29,
+     "end": 44,
+     "key": false
+    },
+    {
+     "clip": 1,
+     "i": 4,
+     "text": "next",
+     "start": 44,
+     "end": 50,
+     "key": true
+    },
+    {
+     "clip": 1,
+     "i": 5,
+     "text": "home,",
+     "start": 50,
+     "end": 58,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "end": 87,
+   "words": [
+    {
+     "clip": 2,
+     "i": 0,
+     "text": "but",
+     "start": 61,
+     "end": 69,
+     "key": false
+    },
+    {
+     "clip": 2,
+     "i": 1,
+     "text": "my",
+     "start": 69,
+     "end": 75,
+     "key": false
+    },
+    {
+     "clip": 2,
+     "i": 2,
+     "text": "clients",
+     "start": 75,
+     "end": 87,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 87,
+   "end": 112,
+   "words": [
+    {
+     "clip": 2,
+     "i": 3,
+     "text": "pick",
+     "start": 87,
+     "end": 96,
+     "key": false
+    },
+    {
+     "clip": 2,
+     "i": 4,
+     "text": "the",
+     "start": 96,
+     "end": 102,
+     "key": false
+    },
+    {
+     "clip": 2,
+     "i": 5,
+     "text": "last",
+     "start": 102,
+     "end": 112,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 112,
+   "end": 140,
+   "words": [
+    {
+     "clip": 2,
+     "i": 6,
+     "text": "home",
+     "start": 112,
+     "end": 121,
+     "key": true
+    },
+    {
+     "clip": 2,
+     "i": 7,
+     "text": "first.",
+     "start": 121,
+     "end": 131,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 140,
+   "end": 160,
+   "words": [
+    {
+     "clip": 3,
+     "i": 0,
+     "text": "Stay",
+     "start": 140,
+     "end": 151,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 1,
+     "text": "till",
+     "start": 151,
+     "end": 156,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 2,
+     "text": "the",
+     "start": 156,
+     "end": 160,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 160,
+   "end": 173,
+   "words": [
+    {
+     "clip": 3,
+     "i": 3,
+     "text": "end",
+     "start": 160,
+     "end": 165,
+     "key": true
+    },
+    {
+     "clip": 3,
+     "i": 4,
+     "text": "for",
+     "start": 165,
+     "end": 170,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 5,
+     "text": "that",
+     "start": 170,
+     "end": 173,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 173,
+   "end": 198,
+   "words": [
+    {
+     "clip": 3,
+     "i": 6,
+     "text": "one",
+     "start": 173,
+     "end": 177,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 7,
+     "text": "question",
+     "start": 177,
+     "end": 191,
+     "key": true
+    },
+    {
+     "clip": 3,
+     "i": 8,
+     "text": "that",
+     "start": 191,
+     "end": 198,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 198,
+   "end": 212,
+   "words": [
+    {
+     "clip": 3,
+     "i": 9,
+     "text": "tells",
+     "start": 198,
+     "end": 204,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 10,
+     "text": "you",
+     "start": 204,
+     "end": 209,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 11,
+     "text": "how",
+     "start": 209,
+     "end": 212,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 212,
+   "end": 241,
+   "words": [
+    {
+     "clip": 3,
+     "i": 12,
+     "text": "many",
+     "start": 212,
+     "end": 218,
+     "key": false
+    },
+    {
+     "clip": 3,
+     "i": 13,
+     "text": "moves",
+     "start": 218,
+     "end": 231,
+     "key": true
+    },
+    {
+     "clip": 3,
+     "i": 14,
+     "text": "you",
+     "start": 231,
+     "end": 241,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 241,
+   "end": 253,
+   "words": [
+    {
+     "clip": 3,
+     "i": 15,
+     "text": "need.",
+     "start": 241,
+     "end": 248,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 253,
+   "end": 264,
+   "words": [
+    {
+     "clip": 4,
+     "i": 0,
+     "text": "So",
+     "start": 253,
+     "end": 256,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 1,
+     "text": "my",
+     "start": 256,
+     "end": 260,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 2,
+     "text": "client",
+     "start": 260,
+     "end": 264,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 264,
+   "end": 278,
+   "words": [
+    {
+     "clip": 4,
+     "i": 3,
+     "text": "came",
+     "start": 264,
+     "end": 271,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 4,
+     "text": "to",
+     "start": 271,
+     "end": 275,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 5,
+     "text": "me",
+     "start": 275,
+     "end": 278,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 278,
+   "end": 309,
+   "words": [
+    {
+     "clip": 4,
+     "i": 6,
+     "text": "wanting",
+     "start": 278,
+     "end": 286,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 7,
+     "text": "more",
+     "start": 286,
+     "end": 300,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 8,
+     "text": "space.",
+     "start": 300,
+     "end": 309,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 309,
+   "end": 348,
+   "words": [
+    {
+     "clip": 4,
+     "i": 9,
+     "text": "4-room",
+     "start": 309,
+     "end": 327,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 10,
+     "text": "to",
+     "start": 327,
+     "end": 330,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 11,
+     "text": "5-room.",
+     "start": 330,
+     "end": 341,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 348,
+   "end": 365,
+   "words": [
+    {
+     "clip": 4,
+     "i": 12,
+     "text": "Pretty",
+     "start": 348,
+     "end": 352,
+     "key": false
+    },
+    {
+     "clip": 4,
+     "i": 13,
+     "text": "simple,",
+     "start": 352,
+     "end": 361,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 365,
+   "end": 376,
+   "words": [
+    {
+     "clip": 4,
+     "i": 14,
+     "text": "right?",
+     "start": 365,
+     "end": 371,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 376,
+   "end": 402,
+   "words": [
+    {
+     "clip": 5,
+     "i": 0,
+     "text": "Not",
+     "start": 376,
+     "end": 389,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 1,
+     "text": "quite.",
+     "start": 389,
+     "end": 397,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 402,
+   "end": 409,
+   "words": [
+    {
+     "clip": 5,
+     "i": 2,
+     "text": "Well,",
+     "start": 402,
+     "end": 407,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 409,
+   "end": 425,
+   "words": [
+    {
+     "clip": 5,
+     "i": 3,
+     "text": "we",
+     "start": 409,
+     "end": 412,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 4,
+     "text": "started",
+     "start": 411,
+     "end": 419,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 5,
+     "text": "with",
+     "start": 419,
+     "end": 425,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 425,
+   "end": 445,
+   "words": [
+    {
+     "clip": 5,
+     "i": 6,
+     "text": "where",
+     "start": 425,
+     "end": 436,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 7,
+     "text": "they",
+     "start": 436,
+     "end": 440,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 8,
+     "text": "wanted",
+     "start": 440,
+     "end": 445,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 445,
+   "end": 461,
+   "words": [
+    {
+     "clip": 5,
+     "i": 9,
+     "text": "to",
+     "start": 445,
+     "end": 450,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 10,
+     "text": "end",
+     "start": 450,
+     "end": 456,
+     "key": true
+    },
+    {
+     "clip": 5,
+     "i": 11,
+     "text": "up",
+     "start": 456,
+     "end": 461,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 461,
+   "end": 483,
+   "words": [
+    {
+     "clip": 5,
+     "i": 12,
+     "text": "and",
+     "start": 461,
+     "end": 467,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 13,
+     "text": "that",
+     "start": 467,
+     "end": 476,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 14,
+     "text": "told",
+     "start": 476,
+     "end": 483,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 483,
+   "end": 505,
+   "words": [
+    {
+     "clip": 5,
+     "i": 15,
+     "text": "us",
+     "start": 483,
+     "end": 490,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 16,
+     "text": "that",
+     "start": 490,
+     "end": 497,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 17,
+     "text": "this",
+     "start": 497,
+     "end": 505,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 505,
+   "end": 525,
+   "words": [
+    {
+     "clip": 5,
+     "i": 18,
+     "text": "wasn't",
+     "start": 505,
+     "end": 515,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 19,
+     "text": "the",
+     "start": 515,
+     "end": 518,
+     "key": false
+    },
+    {
+     "clip": 5,
+     "i": 20,
+     "text": "last",
+     "start": 518,
+     "end": 525,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 525,
+   "end": 535,
+   "words": [
+    {
+     "clip": 5,
+     "i": 21,
+     "text": "move.",
+     "start": 525,
+     "end": 532,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 535,
+   "end": 556,
+   "words": [
+    {
+     "clip": 6,
+     "i": 0,
+     "text": "So",
+     "start": 535,
+     "end": 539,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 1,
+     "text": "the",
+     "start": 539,
+     "end": 544,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 2,
+     "text": "5-room",
+     "start": 544,
+     "end": 556,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 556,
+   "end": 580,
+   "words": [
+    {
+     "clip": 6,
+     "i": 3,
+     "text": "had",
+     "start": 556,
+     "end": 563,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 4,
+     "text": "one",
+     "start": 563,
+     "end": 569,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 5,
+     "text": "job.",
+     "start": 569,
+     "end": 575,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 580,
+   "end": 604,
+   "words": [
+    {
+     "clip": 6,
+     "i": 6,
+     "text": "Don't",
+     "start": 580,
+     "end": 586,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 7,
+     "text": "block",
+     "start": 586,
+     "end": 593,
+     "key": false
+    },
+    {
+     "clip": 6,
+     "i": 8,
+     "text": "the",
+     "start": 593,
+     "end": 604,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 604,
+   "end": 630,
+   "words": [
+    {
+     "clip": 6,
+     "i": 9,
+     "text": "next",
+     "start": 604,
+     "end": 611,
+     "key": true
+    },
+    {
+     "clip": 6,
+     "i": 10,
+     "text": "move.",
+     "start": 611,
+     "end": 618,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 631,
+   "end": 641,
+   "words": [
+    {
+     "clip": 7,
+     "i": 0,
+     "text": "We",
+     "start": 631,
+     "end": 636,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 1,
+     "text": "took",
+     "start": 636,
+     "end": 639,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 2,
+     "text": "a",
+     "start": 639,
+     "end": 642,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 641,
+   "end": 659,
+   "words": [
+    {
+     "clip": 7,
+     "i": 3,
+     "text": "bank",
+     "start": 641,
+     "end": 647,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 4,
+     "text": "loan",
+     "start": 647,
+     "end": 653,
+     "key": true
+    },
+    {
+     "clip": 7,
+     "i": 5,
+     "text": "so",
+     "start": 653,
+     "end": 659,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 659,
+   "end": 677,
+   "words": [
+    {
+     "clip": 7,
+     "i": 6,
+     "text": "they",
+     "start": 659,
+     "end": 662,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 7,
+     "text": "kept",
+     "start": 662,
+     "end": 671,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 8,
+     "text": "more",
+     "start": 671,
+     "end": 677,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 677,
+   "end": 711,
+   "words": [
+    {
+     "clip": 7,
+     "i": 9,
+     "text": "cash",
+     "start": 677,
+     "end": 687,
+     "key": true
+    },
+    {
+     "clip": 7,
+     "i": 10,
+     "text": "and",
+     "start": 687,
+     "end": 701,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 11,
+     "text": "chose",
+     "start": 701,
+     "end": 711,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 711,
+   "end": 726,
+   "words": [
+    {
+     "clip": 7,
+     "i": 12,
+     "text": "a",
+     "start": 711,
+     "end": 717,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 13,
+     "text": "flat",
+     "start": 717,
+     "end": 721,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 14,
+     "text": "that",
+     "start": 721,
+     "end": 726,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 726,
+   "end": 744,
+   "words": [
+    {
+     "clip": 7,
+     "i": 15,
+     "text": "could",
+     "start": 726,
+     "end": 729,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 16,
+     "text": "still",
+     "start": 729,
+     "end": 737,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 17,
+     "text": "sell",
+     "start": 737,
+     "end": 744,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 744,
+   "end": 760,
+   "words": [
+    {
+     "clip": 7,
+     "i": 18,
+     "text": "well",
+     "start": 744,
+     "end": 751,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 19,
+     "text": "when",
+     "start": 751,
+     "end": 756,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 20,
+     "text": "it's",
+     "start": 756,
+     "end": 760,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 760,
+   "end": 779,
+   "words": [
+    {
+     "clip": 7,
+     "i": 21,
+     "text": "time",
+     "start": 760,
+     "end": 766,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 22,
+     "text": "to",
+     "start": 766,
+     "end": 773,
+     "key": false
+    },
+    {
+     "clip": 7,
+     "i": 23,
+     "text": "move",
+     "start": 773,
+     "end": 779,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 779,
+   "end": 791,
+   "words": [
+    {
+     "clip": 7,
+     "i": 24,
+     "text": "again.",
+     "start": 779,
+     "end": 787,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 791,
+   "end": 809,
+   "words": [
+    {
+     "clip": 8,
+     "i": 0,
+     "text": "But",
+     "start": 791,
+     "end": 796,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 1,
+     "text": "my",
+     "start": 796,
+     "end": 801,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 2,
+     "text": "clients",
+     "start": 801,
+     "end": 809,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 809,
+   "end": 826,
+   "words": [
+    {
+     "clip": 8,
+     "i": 3,
+     "text": "ask,",
+     "start": 809,
+     "end": 819,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 826,
+   "end": 846,
+   "words": [
+    {
+     "clip": 8,
+     "i": 4,
+     "text": "will",
+     "start": 826,
+     "end": 829,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 5,
+     "text": "this",
+     "start": 829,
+     "end": 839,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 6,
+     "text": "home",
+     "start": 839,
+     "end": 846,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 846,
+   "end": 873,
+   "words": [
+    {
+     "clip": 8,
+     "i": 7,
+     "text": "still",
+     "start": 846,
+     "end": 852,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 8,
+     "text": "work",
+     "start": 852,
+     "end": 863,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 9,
+     "text": "for",
+     "start": 863,
+     "end": 873,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 873,
+   "end": 896,
+   "words": [
+    {
+     "clip": 8,
+     "i": 10,
+     "text": "my",
+     "start": 873,
+     "end": 878,
+     "key": false
+    },
+    {
+     "clip": 8,
+     "i": 11,
+     "text": "next",
+     "start": 878,
+     "end": 883,
+     "key": true
+    },
+    {
+     "clip": 8,
+     "i": 12,
+     "text": "move?",
+     "start": 883,
+     "end": 892,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 896,
+   "end": 919,
+   "words": [
+    {
+     "clip": 9,
+     "i": 0,
+     "text": "So",
+     "start": 896,
+     "end": 912,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 1,
+     "text": "how",
+     "start": 912,
+     "end": 916,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 2,
+     "text": "many",
+     "start": 916,
+     "end": 919,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 919,
+   "end": 941,
+   "words": [
+    {
+     "clip": 9,
+     "i": 3,
+     "text": "moves",
+     "start": 919,
+     "end": 930,
+     "key": true
+    },
+    {
+     "clip": 9,
+     "i": 4,
+     "text": "are",
+     "start": 930,
+     "end": 935,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 5,
+     "text": "between",
+     "start": 935,
+     "end": 941,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 941,
+   "end": 968,
+   "words": [
+    {
+     "clip": 9,
+     "i": 6,
+     "text": "you",
+     "start": 941,
+     "end": 953,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 7,
+     "text": "and",
+     "start": 953,
+     "end": 962,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 8,
+     "text": "where",
+     "start": 962,
+     "end": 968,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 968,
+   "end": 988,
+   "words": [
+    {
+     "clip": 9,
+     "i": 9,
+     "text": "you",
+     "start": 968,
+     "end": 979,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 10,
+     "text": "want",
+     "start": 979,
+     "end": 985,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 11,
+     "text": "to",
+     "start": 985,
+     "end": 988,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 988,
+   "end": 1001,
+   "words": [
+    {
+     "clip": 9,
+     "i": 12,
+     "text": "end",
+     "start": 988,
+     "end": 991,
+     "key": true
+    },
+    {
+     "clip": 9,
+     "i": 13,
+     "text": "up?",
+     "start": 991,
+     "end": 997,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1001,
+   "end": 1018,
+   "words": [
+    {
+     "clip": 9,
+     "i": 14,
+     "text": "If",
+     "start": 1001,
+     "end": 1004,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 15,
+     "text": "you",
+     "start": 1003,
+     "end": 1006,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 16,
+     "text": "can't",
+     "start": 1006,
+     "end": 1018,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1018,
+   "end": 1035,
+   "words": [
+    {
+     "clip": 9,
+     "i": 17,
+     "text": "answer",
+     "start": 1018,
+     "end": 1023,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 18,
+     "text": "that,",
+     "start": 1023,
+     "end": 1031,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1035,
+   "end": 1067,
+   "words": [
+    {
+     "clip": 9,
+     "i": 19,
+     "text": "then",
+     "start": 1035,
+     "end": 1048,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 20,
+     "text": "don't",
+     "start": 1048,
+     "end": 1058,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 21,
+     "text": "move",
+     "start": 1058,
+     "end": 1067,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 1067,
+   "end": 1088,
+   "words": [
+    {
+     "clip": 9,
+     "i": 22,
+     "text": "yet.",
+     "start": 1067,
+     "end": 1076,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1088,
+   "end": 1106,
+   "words": [
+    {
+     "clip": 9,
+     "i": 23,
+     "text": "DM",
+     "start": 1088,
+     "end": 1096,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 24,
+     "text": "me",
+     "start": 1096,
+     "end": 1101,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 25,
+     "text": "\"END\"",
+     "start": 1101,
+     "end": 1106,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 1106,
+   "end": 1130,
+   "words": [
+    {
+     "clip": 9,
+     "i": 26,
+     "text": "and",
+     "start": 1106,
+     "end": 1118,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 27,
+     "text": "let's",
+     "start": 1118,
+     "end": 1126,
+     "key": false
+    },
+    {
+     "clip": 9,
+     "i": 28,
+     "text": "map",
+     "start": 1126,
+     "end": 1130,
+     "key": false
+    }
+   ]
+  },
+  {
+   "start": 1130,
+   "end": 1147,
+   "words": [
+    {
+     "clip": 9,
+     "i": 29,
+     "text": "yours.",
+     "start": 1130,
+     "end": 1137,
+     "key": false
+    }
+   ]
+  }
+ ]
+}

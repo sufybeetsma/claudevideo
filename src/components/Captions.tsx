@@ -1,13 +1,16 @@
 import React from 'react';
 import {spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import captions from '../data/captions.json';
-import {C, extrude, FONT, SAFE, SAFE_W} from '../theme';
+import {C, CaptionPage, extrude, FONT, SAFE, SAFE_W} from '../theme';
 
 /** Word-by-word animated captions, kept inside the IG/TikTok safe zone (lower-middle of the frame). */
-export const Captions: React.FC = () => {
+export const Captions: React.FC<{pages?: CaptionPage[]; topFor?: (clip: number) => number}> = ({
+  pages = captions.pages,
+  topFor = () => 1170,
+}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const page = captions.pages.find((p) => frame >= p.start && frame < p.end);
+  const page = pages.find((p) => frame >= p.start && frame < p.end);
   if (!page) return null;
   const enter = spring({frame: frame - page.start, fps, config: {damping: 14, stiffness: 220}});
 
@@ -17,7 +20,7 @@ export const Captions: React.FC = () => {
         position: 'absolute',
         left: SAFE.left,
         width: SAFE_W,
-        top: 1170,
+        top: topFor(page.words[0].clip),
         height: 260,
         display: 'flex',
         flexWrap: 'wrap',

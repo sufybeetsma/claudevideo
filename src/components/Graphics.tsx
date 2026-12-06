@@ -11,7 +11,7 @@ const clip = (id: number) => {
 
 /** Every graphic lives in this top band of the safe zone (above faces), except the B-roll panel. */
 const TOP = SAFE.top + 20;
-const band: React.CSSProperties = {
+export const band: React.CSSProperties = {
   position: 'absolute',
   left: SAFE.left,
   width: SAFE_W,
@@ -21,7 +21,7 @@ const band: React.CSSProperties = {
   alignItems: 'center',
   gap: 16,
 };
-const H = (size: number, color: string = C.ink, depth = 0): React.CSSProperties => ({
+export const H = (size: number, color: string = C.ink, depth = 0): React.CSSProperties => ({
   fontFamily: FONT,
   textShadow: depth ? extrude(color === C.cream ? C.maroonDark : color === C.maroon ? C.maroonDark : C.creamEdge, depth, false) : undefined,
   fontWeight: 900,

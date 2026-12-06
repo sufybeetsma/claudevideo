@@ -31,13 +31,19 @@ export const extrude = (color: string, depth = 6, shadow = true) =>
 
 export const FONT = "'Montserrat', 'Inter', sans-serif";
 
-type Word = (typeof captions.words)[number];
+export type Word = {clip: number; i: number; text: string; start: number; end: number; key: boolean};
+export type CaptionPage = {start: number; end: number; words: Word[]};
 const bare = (s: string) => s.toLowerCase().replace(/[^a-z0-9-]/g, '');
 
-/** Frame at which `text` is spoken in A-roll clip `clip` (nth occurrence). */
-export const at = (clip: number, text: string, nth = 0, edge: 'start' | 'end' = 'start'): number => {
-  const hits = captions.words.filter((w: Word) => w.clip === clip && bare(w.text).startsWith(bare(text)));
-  const w = hits[nth];
-  if (!w) throw new Error(`word "${text}" (#${nth}) not found in clip ${clip}`);
-  return w[edge];
-};
+/** Returns at(clip, text, nth, edge): the frame at which `text` is spoken in A-roll clip `clip`. */
+export const makeAt =
+  (words: Word[]) =>
+  (clip: number, text: string, nth = 0, edge: 'start' | 'end' = 'start'): number => {
+    const hits = words.filter((w) => w.clip === clip && bare(w.text).startsWith(bare(text)));
+    const w = hits[nth];
+    if (!w) throw new Error(`word "${text}" (#${nth}) not found in clip ${clip}`);
+    return w[edge];
+  };
+
+/** Video 1's word lookup. */
+export const at = makeAt(captions.words);
