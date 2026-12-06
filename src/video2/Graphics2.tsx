@@ -38,46 +38,12 @@ export const graphicOn = (f: number) => WINDOWS.some(([a, b]) => f >= a && f < b
 
 // ---------- sound design ----------
 export const SFX2: {frame: number; file: string; volume: number}[] = [
-  // Every sound marks a beat in the story. Kit: public/sfx2 (scripts/make_sfx2.py).
-  // Cold open: slam in on the question, swoosh the graphic, notification-style ping when the end goal lands
-  {frame: 0, file: 'impact', volume: 0.7},
-  {frame: T.moves10 - 4, file: 'swoosh', volume: 0.45},
-  {frame: T.end10, file: 'pop', volume: 0.55},
-  // Reverse swell sucks us out of the cold open into the story
-  {frame: T.c10.end - 32, file: 'reverse', volume: 0.4},
-  // Hook: "next home" vs "LAST home" - the reveal gets the bass drop
-  {frame: T.next1 - 4, file: 'swoosh', volume: 0.4},
-  {frame: T.c2.start - 2, file: 'swoosh', volume: 0.4},
-  {frame: T.last2 - 48, file: 'riser', volume: 0.35},
-  {frame: T.last2, file: 'impact', volume: 0.75},
-  // Retention promise: shutter click on "stay till the end"
-  {frame: T.end3, file: 'click', volume: 0.6},
-  {frame: T.question3 - 3, file: 'swoosh', volume: 0.35},
-  // The client story
-  {frame: T.space4 - 3, file: 'swoosh', volume: 0.35},
-  {frame: T.r5, file: 'pop', volume: 0.55},
-  // "Not quite." - record scratch, the classic wait-what moment
-  {frame: T.not5 - 3, file: 'scratch', volume: 0.55},
-  {frame: T.end5 - 6, file: 'swoosh', volume: 0.35},
-  {frame: T.end5, file: 'pop', volume: 0.5},
-  // "Don't block the next move" lands with weight
-  {frame: T.job6 - 5, file: 'swoosh', volume: 0.35},
-  {frame: T.block6, file: 'impact', volume: 0.55},
-  // The plan: ticks as each item checks off, ka-ching on the cash
-  {frame: T.bank7 - 5, file: 'swoosh', volume: 0.35},
-  {frame: T.bank7 + 4, file: 'click', volume: 0.5},
-  {frame: T.cash7, file: 'cash', volume: 0.45},
-  {frame: T.sell7, file: 'click', volume: 0.5},
-  // The question clients ask
-  {frame: T.will8 - 5, file: 'swoosh', volume: 0.35},
-  {frame: T.next8, file: 'pop', volume: 0.5},
-  // Payoff + warning
-  {frame: T.moves9 - 4, file: 'swoosh', volume: 0.35},
-  {frame: T.end9, file: 'pop', volume: 0.5},
-  {frame: T.dont9, file: 'impact', volume: 0.5},
-  // CTA: build, then the DM notification ping
-  {frame: T.dm9 - 48, file: 'riser', volume: 0.35},
-  {frame: T.dm9, file: 'notif', volume: 0.55},
+  // Kept deliberately sparse: one sound per key beat only. Kit: public/sfx2 (scripts/make_sfx2.py).
+  {frame: 0, file: 'impact', volume: 0.35}, // cold open lands
+  {frame: T.last2, file: 'impact', volume: 0.4}, // "...the LAST home" reveal
+  {frame: T.not5 - 3, file: 'scratch', volume: 0.25}, // "Not quite."
+  {frame: T.cash7, file: 'cash', volume: 0.22}, // "more cash"
+  {frame: T.dm9, file: 'notif', volume: 0.3}, // "DM me"
 ];
 
 // ---------- reusable pieces ----------
