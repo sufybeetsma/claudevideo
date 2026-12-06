@@ -29,43 +29,40 @@ export const T = {
 };
 const TOTAL = timeline.total;
 
+/** When a top graphic is on screen (captions step back during these). */
+const WINDOWS: [number, number][] = [
+  [0, T.c10.end], [T.next1 - 3, T.c2.end], [T.end3, T.c3.end], [T.space4, T.c4.end], [T.not5, T.c5.end],
+  [T.job6 - 4, T.c6.end], [T.bank7 - 4, T.c7.end], [T.will8 - 4, T.c8.end], [T.moves9, TOTAL + 1],
+];
+export const graphicOn = (f: number) => WINDOWS.some(([a, b]) => f >= a && f < b);
+
 // ---------- sound design ----------
 export const SFX2: {frame: number; file: string; volume: number}[] = [
   // cold open
   {frame: 0, file: 'boom', volume: 0.5},
   {frame: T.moves10 - 3, file: 'whoosh', volume: 0.35},
-  {frame: T.between10, file: 'pop', volume: 0.4},
-  {frame: T.where10, file: 'pop', volume: 0.4},
   {frame: T.end10, file: 'ding', volume: 0.4},
   {frame: T.next1 - 3, file: 'whoosh', volume: 0.35},
   {frame: T.c2.start, file: 'whoosh', volume: 0.4},
   {frame: T.last2, file: 'boom', volume: 0.55},
   {frame: T.end3, file: 'pop', volume: 0.45},
-  {frame: T.question3, file: 'whoosh', volume: 0.35},
   {frame: T.moves3, file: 'ding', volume: 0.3},
   {frame: T.space4, file: 'pop', volume: 0.45},
-  {frame: T.r4, file: 'whoosh', volume: 0.35},
   {frame: T.r5, file: 'pop', volume: 0.5},
-  {frame: T.simple4, file: 'tick', volume: 0.6},
   {frame: T.not5, file: 'buzz', volume: 0.22},
   {frame: T.end5, file: 'riser', volume: 0.25},
-  {frame: T.end5 + 18, file: 'ding', volume: 0.35},
-  {frame: T.last5, file: 'pop', volume: 0.45},
   {frame: T.job6 - 4, file: 'whoosh', volume: 0.35},
   {frame: T.block6, file: 'boom', volume: 0.45},
   {frame: T.bank7 - 4, file: 'whoosh', volume: 0.35},
-  {frame: T.bank7 + 4, file: 'tick', volume: 0.6},
   {frame: T.cash7, file: 'coin', volume: 0.35},
   {frame: T.sell7, file: 'tick', volume: 0.6},
   {frame: T.will8 - 4, file: 'whoosh', volume: 0.35},
   {frame: T.next8, file: 'pop', volume: 0.45},
   {frame: T.moves9, file: 'whoosh', volume: 0.35},
   {frame: T.end9, file: 'ding', volume: 0.3},
-  {frame: T.cant9, file: 'pop', volume: 0.45},
   {frame: T.dont9, file: 'buzz', volume: 0.18},
   {frame: T.dm9 - 26, file: 'riser', volume: 0.35},
   {frame: T.dm9, file: 'ding', volume: 0.45},
-  {frame: T.map9, file: 'pop', volume: 0.45},
 ];
 
 // ---------- reusable pieces ----------

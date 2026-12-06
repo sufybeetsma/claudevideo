@@ -6,7 +6,7 @@ import {ARoll, CutFlash, Punch} from '../Main';
 import {Captions} from '../components/Captions';
 import {SafeZone} from '../components/SafeZone';
 import {CaptionPage} from '../theme';
-import {at, Graphics2, SFX2} from './Graphics2';
+import {at, graphicOn, Graphics2, SFX2} from './Graphics2';
 
 /** Punch-in zooms on the emphasis words. */
 const PUNCHES2: Punch[] = [
@@ -28,10 +28,10 @@ export const Video2: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
     ))}
     <Graphics2 />
     {/* From clip 4 she is framed lower, so captions sit above her head there instead of over her face */}
-    <Captions pages={captions.pages as CaptionPage[]} topFor={(clip) => (clip >= 4 ? 730 : 1170)} />
+    <Captions pages={captions.pages as CaptionPage[]} topFor={(clip) => (clip >= 4 ? 730 : 1170)} calm quietAt={graphicOn} />
     {SFX2.map((s, i) => (
       <Sequence key={i} from={Math.max(0, s.frame)} durationInFrames={60} name={`sfx ${s.file}`}>
-        <Audio src={staticFile(`sfx/${s.file}.wav`)} volume={s.volume} />
+        <Audio src={staticFile(`sfx/${s.file}.wav`)} volume={s.volume * 0.75} />
       </Sequence>
     ))}
     {/* Background music bed under the voice, fading out over the last 1.5s */}
