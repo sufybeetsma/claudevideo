@@ -1,0 +1,152 @@
+{
+  "_comment": "Raw/minimal variant of video 2: no cold open, clip 3 ('stay till the end') dropped. Reuses public/video2/a*.mp4.",
+  "fps": 30,
+  "transcript": "videos/video2/transcript.raw.json",
+  "data_dir": "src/video2raw/data",
+  "clips_prefix": "video2/",
+  "transcript_txt": "videos/video2raw/transcript.txt",
+  "keywords": [
+    "last",
+    "next",
+    "moves",
+    "move",
+    "end",
+    "5-room",
+    "4-room",
+    "space",
+    "loan",
+    "cash",
+    "sell",
+    "question",
+    "simple",
+    "\"end\""
+  ],
+  "aroll": [
+    {
+      "id": 1,
+      "tx": "1",
+      "file": "1.mov",
+      "in": 1.55,
+      "out": 3.58,
+      "zoom": 1.0
+    },
+    {
+      "id": 2,
+      "tx": "2",
+      "file": "2.mov",
+      "in": 2.7,
+      "out": 5.3,
+      "zoom": 1.1
+    },
+    {
+      "id": 4,
+      "tx": "4",
+      "file": "4.mov",
+      "in": 0.9,
+      "out": 5.25,
+      "zoom": 1.08,
+      "cuts": [
+        [
+          2.98,
+          3.28
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "tx": "5",
+      "file": "5.mov",
+      "in": 0.4,
+      "out": 6.05,
+      "zoom": 1.0,
+      "cuts": [
+        [
+          1.22,
+          1.52
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "tx": "6",
+      "file": "6.mov",
+      "in": 0.92,
+      "out": 4.5,
+      "zoom": 1.12,
+      "cuts": [
+        [
+          2.32,
+          2.7
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "tx": "7",
+      "file": "7.mov",
+      "in": 0.7,
+      "out": 6.35,
+      "zoom": 1.0,
+      "cuts": [
+        [
+          2.78,
+          3.08
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "tx": "8",
+      "file": "8.mov",
+      "in": 0.35,
+      "out": 4.1,
+      "zoom": 1.1,
+      "cuts": [
+        [
+          1.38,
+          1.62
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "tx": "9",
+      "file": "9.mov",
+      "in": 0.0,
+      "out": 8.8,
+      "zoom": 1.0,
+      "cuts": [
+        [
+          3.38,
+          3.7
+        ],
+        [
+          6.4,
+          6.75
+        ]
+      ]
+    }
+  ],
+  "corrections": {
+    "4": {
+      "8": "space.",
+      "9": "4-room",
+      "10": "",
+      "11": "",
+      "13": "5-room.",
+      "14": ""
+    },
+    "6": {
+      "2": "5-room",
+      "3": "",
+      "8": "block"
+    },
+    "8": {
+      "3": "ask,"
+    },
+    "9": {
+      "23": "DM",
+      "24": "me \"END\""
+    }
+  }
+}

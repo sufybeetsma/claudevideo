@@ -1,0 +1,71 @@
+{
+ "fps": 30,
+ "total": 1026,
+ "aroll": [
+  {
+   "id": 1,
+   "src": "video2/a1.mp4",
+   "from": 0,
+   "dur": 61,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 2,
+   "src": "video2/a2.mp4",
+   "from": 61,
+   "dur": 78,
+   "zoom": 1.1,
+   "voiceover": false
+  },
+  {
+   "id": 4,
+   "src": "video2/a4.mp4",
+   "from": 139,
+   "dur": 122,
+   "zoom": 1.08,
+   "voiceover": false
+  },
+  {
+   "id": 5,
+   "src": "video2/a5.mp4",
+   "from": 261,
+   "dur": 160,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 6,
+   "src": "video2/a6.mp4",
+   "from": 421,
+   "dur": 96,
+   "zoom": 1.12,
+   "voiceover": false
+  },
+  {
+   "id": 7,
+   "src": "video2/a7.mp4",
+   "from": 517,
+   "dur": 160,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 8,
+   "src": "video2/a8.mp4",
+   "from": 677,
+   "dur": 105,
+   "zoom": 1.1,
+   "voiceover": false
+  },
+  {
+   "id": 9,
+   "src": "video2/a9.mp4",
+   "from": 782,
+   "dur": 244,
+   "zoom": 1.0,
+   "voiceover": false
+  }
+ ],
+ "broll": []
+}
