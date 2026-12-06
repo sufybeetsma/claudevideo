@@ -23,6 +23,14 @@
   ],
   "aroll": [
     {
+      "id": 10,
+      "tx": "9",
+      "file": "9.mov",
+      "in": 0.48,
+      "out": 3.42,
+      "zoom": 1.06
+    },
+    {
       "id": 1,
       "tx": "1",
       "file": "1.mov",
@@ -156,5 +164,6 @@
       "23": "DM",
       "24": "me \"END\""
     }
-  }
+  },
+  "_comment_hook": "Clip 10 is a cold-open hook lifted from the end (clip 9's question), played before the main hook."
 }

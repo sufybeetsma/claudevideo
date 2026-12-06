@@ -15,6 +15,7 @@ const clip = (id: number) => {
 
 // ---------- timings (all from the transcript) ----------
 export const T = {
+  c10: clip(10), moves10: at(10, 'moves'), between10: at(10, 'between'), where10: at(10, 'where'), end10: at(10, 'want'),
   c1: clip(1), c2: clip(2), c3: clip(3), c4: clip(4), c5: clip(5), c6: clip(6), c7: clip(7), c8: clip(8), c9: clip(9),
   next1: at(1, 'next'),
   last2: at(2, 'last'),
@@ -30,6 +31,12 @@ const TOTAL = timeline.total;
 
 // ---------- sound design ----------
 export const SFX2: {frame: number; file: string; volume: number}[] = [
+  // cold open
+  {frame: 0, file: 'boom', volume: 0.5},
+  {frame: T.moves10 - 3, file: 'whoosh', volume: 0.35},
+  {frame: T.between10, file: 'pop', volume: 0.4},
+  {frame: T.where10, file: 'pop', volume: 0.4},
+  {frame: T.end10, file: 'ding', volume: 0.4},
   {frame: T.next1 - 3, file: 'whoosh', volume: 0.35},
   {frame: T.c2.start, file: 'whoosh', volume: 0.4},
   {frame: T.last2, file: 'boom', volume: 0.55},
@@ -150,6 +157,24 @@ const Journey: React.FC<{
 };
 
 // ---------- scenes ----------
+/** Cold open: the closing question, played first as the hook. */
+const ColdOpen: React.FC = () => (
+  <Pop from={0} to={T.c10.end} style={band} float={false}>
+    <Pop from={T.moves10 - 3} to={T.c10.end} dir="down" float={false}>
+      <div style={H(70, C.cream, 6)}>How many moves?</div>
+    </Pop>
+    <Journey
+      from={2}
+      stops={[
+        {label: 'You', at: 4},
+        {label: '', at: T.between10, mystery: true},
+        {label: '', at: T.where10, mystery: true},
+        {label: 'End goal', at: T.end10, goal: true},
+      ]}
+    />
+  </Pop>
+);
+
 const Hook: React.FC = () => (
   <>
     <Pop from={T.next1 - 3} to={T.c1.end} style={band}>
@@ -399,6 +424,7 @@ const CTA: React.FC = () => {
 
 export const Graphics2: React.FC = () => (
   <AbsoluteFill style={{fontFamily: FONT}}>
+    <ColdOpen />
     <Hook />
     <OneQuestion />
     <MoreSpace />
