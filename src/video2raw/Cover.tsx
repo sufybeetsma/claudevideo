@@ -12,7 +12,7 @@ export const Video2Cover: React.FC<{showGrid?: boolean}> = ({showGrid}) => (
     <Img src={staticFile('covers/v2.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     {/* soft darkening top and bottom so the type pops on any screen */}
     <AbsoluteFill
-      style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 38%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)'}}
+      style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.6) 85%)'}}
     />
     <div style={{position: 'absolute', top: 440, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
       <div
@@ -30,7 +30,7 @@ export const Video2Cover: React.FC<{showGrid?: boolean}> = ({showGrid}) => (
         Buying your next home?
       </div>
     </div>
-    <div style={{position: 'absolute', top: 1050, left: 40, right: 40, textAlign: 'center', lineHeight: 0.98}}>
+    <div style={{position: 'absolute', top: 1130, left: 40, right: 40, textAlign: 'center', lineHeight: 0.98}}>
       <div style={{fontWeight: 900, fontSize: 104, color: C.cream, textTransform: 'uppercase', textShadow: extrude(C.ink, 7)}}>
         Pick your
       </div>
