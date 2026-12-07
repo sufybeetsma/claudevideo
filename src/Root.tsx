@@ -1,11 +1,12 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
 import {Main} from './Main';
 import timeline from './data/timeline.json';
 import timeline2 from './video2/data/timeline.json';
 import {Video2} from './video2/Video2';
 import timeline2raw from './video2raw/data/timeline.json';
 import {Video2Raw} from './video2raw/Video2Raw';
+import {Video2Cover} from './video2raw/Cover';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => (
@@ -34,5 +35,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Video2SafeZone" component={Video2} durationInFrames={timeline2.total} fps={timeline2.fps} width={1080} height={1920} defaultProps={{showSafeZone: true}} />
     <Composition id="Video2Raw" component={Video2Raw} durationInFrames={timeline2raw.total} fps={timeline2raw.fps} width={1080} height={1920} defaultProps={{showSafeZone: false}} />
     <Composition id="Video2RawSafeZone" component={Video2Raw} durationInFrames={timeline2raw.total} fps={timeline2raw.fps} width={1080} height={1920} defaultProps={{showSafeZone: true}} />
+    <Still id="Video2Cover" component={Video2Cover} width={1080} height={1920} defaultProps={{showGrid: false}} />
+    <Still id="Video2CoverGrid" component={Video2Cover} width={1080} height={1920} defaultProps={{showGrid: true}} />
   </>
 );
