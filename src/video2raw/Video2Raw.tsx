@@ -67,7 +67,7 @@ const HookText: React.FC = () => {
           textAlign: 'center',
         }}
       >
-        <div style={{...H(50, C.ink), whiteSpace: 'nowrap'}}>Upgrading to a 5-room?</div>
+        <div style={{...H(50, C.ink), whiteSpace: 'nowrap'}}>Buying your next home?</div>
         <div style={{...H(46, C.maroon), marginTop: 4}}>Watch this first.</div>
       </div>
     </div>
