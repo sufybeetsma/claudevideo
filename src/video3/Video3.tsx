@@ -94,7 +94,7 @@ const TwoGroups: React.FC<{from: number; a: number; b: number; to: number; title
     <div style={{display: 'flex', gap: 10, alignItems: 'center', marginTop: 12}}>
       <Pop from={a} to={to} dir="left" float={false}>
         <div style={{...H(27, C.cream, 3), whiteSpace: 'nowrap', background: `linear-gradient(180deg, #B4537F, ${C.maroon} 60%)`, padding: '14px 16px', borderRadius: 20, boxShadow: `0 9px 0 ${C.maroonDark}, 0 20px 30px rgba(0,0,0,0.45)`}}>
-          Buyers compete for it
+          Buyers compete for
         </div>
       </Pop>
       <Pop from={b - 6} to={to} dir="none" float={false}>
@@ -224,8 +224,8 @@ export const Video3: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
       </Sequence>
     ))}
     <Audio
-      src={staticFile('music/bed.mp3')}
-      volume={(f) => 0.09 * interpolate(f, [TOTAL - 45, TOTAL - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+      src={staticFile('music/soft.mp3')}
+      volume={(f) => 0.28 * interpolate(f, [0, 12, TOTAL - 45, TOTAL - 1], [0.4, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
     />
     {showSafeZone ? <SafeZone /> : null}
   </AbsoluteFill>
