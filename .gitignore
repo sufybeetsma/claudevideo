@@ -1,0 +1,16 @@
+node_modules/
+public/clips/
+out/*.png
+.DS_Store
+out/final.mp4
+out/video 1 edited.mp4
+hyperframes/assets/clips/
+hyperframes/renders/
+hyperframes/node_modules/
+hyperframes/.hyperframes/
+public/video2/
+out/v2/
+out/v3/
+public/video3/
+public/video4/
+out/v4/
