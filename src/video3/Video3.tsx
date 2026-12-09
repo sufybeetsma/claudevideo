@@ -213,7 +213,7 @@ export const Video3: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
       <MopWave />
       <PricesRose />
       {/* Loop: the video ends on the same title it opens with, so the replay reads as one continuous sentence */}
-      <Pop from={T.which6} to={TOTAL + 1} style={band} float={false}>
+      <Pop from={T.which6} to={TOTAL + 30} style={band} float={false}>
         <Pill size={56}>Which one is YOUR flat?</Pill>
       </Pop>
       <CTA />
