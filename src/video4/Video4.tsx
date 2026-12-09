@@ -4,33 +4,48 @@ import {StackedBlocks} from '../common/StackedBlocks';
 
 /**
  * Video 4: "Stepping stone". Text-on-B-roll brand reel: the drive through the Alps with two lines of text
- * in the house stacked-block format, over soft music. Follows the reference reel's text and timing.
+ * in plain white (the stacked-block format is for the cover only), over soft music. Follows the reference reel's text and timing.
  */
 export const V4_FRAMES = 218; // 7.27s, the full clip
-const CY = 1180; // stack centre: below the mirror, inside the safe zone
+
+/** Plain text, like the reference: white, left-aligned in the sky, a soft shadow, a gentle fade. */
+const Plain: React.FC<{from: number; to: number; lines: string[]}> = ({from, to, lines}) => {
+  const frame = useCurrentFrame();
+  if (frame < from || frame >= to) return null;
+  const o = interpolate(frame, [from, from + 8, to - 8, to], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        top: 330,
+        left: 110,
+        right: 160,
+        fontFamily: "'Inter', sans-serif",
+        fontWeight: 600,
+        fontSize: 50,
+        lineHeight: 1.3,
+        color: '#fff',
+        textShadow: '0 2px 8px rgba(0,0,0,0.35)',
+        opacity: o,
+      }}
+    >
+      {lines.map((l, i) => (
+        <div key={i} style={{whiteSpace: 'nowrap'}}>{l}</div>
+      ))}
+    </div>
+  );
+};
 
 export const Video4: React.FC = () => {
   const frame = useCurrentFrame();
-  const scale = interpolate(frame, [0, V4_FRAMES], [1.0, 1.06]);
+  const scale = interpolate(frame, [0, V4_FRAMES], [1.0, 1.04]);
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <AbsoluteFill style={{overflow: 'hidden'}}>
         <OffthreadVideo muted src={staticFile('video4/drive.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${scale})`}} />
       </AbsoluteFill>
-      <StackedBlocks
-        from={6}
-        to={86}
-        centerY={CY}
-        fontSize={68}
-        blocks={[{text: 'What if the home'}, {text: "you're living in today", key: true}, {text: 'could be…'}]}
-      />
-      <StackedBlocks
-        from={92}
-        to={V4_FRAMES + 10}
-        centerY={CY}
-        fontSize={68}
-        blocks={[{text: 'the stepping stone', key: true}, {text: 'to the life'}, {text: "you've always wanted?"}]}
-      />
+      <Plain from={6} to={90} lines={["What if the home you're", 'living in today…']} />
+      <Plain from={92} to={V4_FRAMES + 10} lines={['Could be the stepping stone', "to the life you've always wanted?"]} />
       <Audio src={staticFile('music/soft.mp3')} volume={(f) => interpolate(f, [0, 10, V4_FRAMES - 20, V4_FRAMES], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     </AbsoluteFill>
   );
