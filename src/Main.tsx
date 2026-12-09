@@ -8,7 +8,7 @@ import {Sfx} from './components/Sfx';
 import {at} from './theme';
 
 /** Extra punch-in zooms (absolute frame -> added scale) on emphasis words. */
-const PUNCHES: {frame: number; amount: number}[] = [
+const PUNCHES: {frame: number; amount: number; snap?: boolean}[] = [
   {frame: at(1, 'three'), amount: 0.12},
   {frame: at(5, 'usable'), amount: 0.08},
   {frame: at(7, 'worthwhile'), amount: 0.1},
@@ -16,7 +16,8 @@ const PUNCHES: {frame: number; amount: number}[] = [
   {frame: at(12, 'dm'), amount: 0.08},
 ];
 
-export type Punch = {frame: number; amount: number};
+/** snap: an instant jump-cut zoom (held to the end of the clip) instead of a springy push-in. */
+export type Punch = {frame: number; amount: number; snap?: boolean};
 
 export const ARoll: React.FC<{src: string; from: number; dur: number; zoom: number; punches?: Punch[]}> = ({
   src,
@@ -31,7 +32,7 @@ export const ARoll: React.FC<{src: string; from: number; dur: number; zoom: numb
   let scale = zoom + 0.04 * (frame / dur); // slow push-in
   for (const p of punches) {
     if (p.frame >= from && p.frame < from + dur && abs >= p.frame) {
-      scale += p.amount * spring({frame: abs - p.frame, fps, config: {damping: 16, stiffness: 200}});
+      scale += p.snap ? p.amount : p.amount * spring({frame: abs - p.frame, fps, config: {damping: 16, stiffness: 200}});
     }
   }
   return (

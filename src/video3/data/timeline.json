@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "total": 1287,
+ "aroll": [
+  {
+   "id": 9,
+   "src": "video3/a9.mp4",
+   "from": 0,
+   "dur": 86,
+   "zoom": 1.08,
+   "voiceover": false
+  },
+  {
+   "id": 1,
+   "src": "video3/a1.mp4",
+   "from": 86,
+   "dur": 181,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 2,
+   "src": "video3/a2.mp4",
+   "from": 267,
+   "dur": 169,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 3,
+   "src": "video3/a3.mp4",
+   "from": 436,
+   "dur": 115,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 4,
+   "src": "video3/a4.mp4",
+   "from": 551,
+   "dur": 73,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 5,
+   "src": "video3/a5.mp4",
+   "from": 624,
+   "dur": 226,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 6,
+   "src": "video3/a6.mp4",
+   "from": 850,
+   "dur": 151,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 7,
+   "src": "video3/a7.mp4",
+   "from": 1001,
+   "dur": 86,
+   "zoom": 1.0,
+   "voiceover": false
+  },
+  {
+   "id": 8,
+   "src": "video3/a8.mp4",
+   "from": 1087,
+   "dur": 200,
+   "zoom": 1.0,
+   "voiceover": false
+  }
+ ],
+ "broll": []
+}
