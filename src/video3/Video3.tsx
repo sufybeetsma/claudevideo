@@ -20,14 +20,15 @@ const clip = (id: number) => {
 };
 const TOTAL = timeline.total;
 const T = {
-  c9: clip(9), c1: clip(1), c3: clip(3), c5: clip(5), c8: clip(8), c6: clip(6),
+  c9: clip(9), c1: clip(1), c3: clip(3), c5: clip(5), c7: clip(7),
   buyers9: at(9, 'buyers'), competing9: at(9, 'competing'), price9: at(9, 'price'),
   k15: at(1, '15,000'), so1: at(1, 'so'), crowd1: at(1, 'crowd'),
-  about2: at(2, 'about'), n13: at(2, '13,500'), n15: at(2, '13,500') + 14,
+  about2: at(2, 'about'), n13: at(2, '13,500'), n15: at(2, '15,000'),
   n19: at(3, '19,500'), y28: at(3, '2028'), whoa3: at(3, 'whoa'), sellers3: at(3, 'sellers'),
   data4: at(4, 'data'),
   pct5: at(5, '0.6'), trans5: at(5, 'transactions'), so5: at(5, 'so'), features5: at(5, 'features'),
-  which6: at(6, 'which'), group6: at(6, 'group'),
+  group6: at(6, 'group'),
+  price7: at(7, 'price'),
   before8: at(8, 'before'), speak8: at(8, 'speak'),
 };
 
@@ -36,8 +37,8 @@ const WINDOWS: [number, number][] = [
   [T.k15, T.so1],
   [T.about2, T.c3.end],
   [T.pct5, T.so5],
-  [T.before8, T.c8.end],
-  [T.which6, TOTAL + 1],
+  [T.group6, T.c7.end],
+  [T.before8, TOTAL + 1],
 ];
 const graphicOn = (f: number) => WINDOWS.some(([a, b]) => f >= a && f < b);
 
@@ -45,12 +46,13 @@ const PUNCHES: Punch[] = [
   {frame: T.competing9, amount: 0.14, snap: true},
   {frame: T.k15, amount: 0.16, snap: true},
   {frame: T.crowd1, amount: 0.06},
-  {frame: T.n19, amount: 0.08},
+  {frame: T.n15, amount: 0.08},
   {frame: T.whoa3, amount: 0.2, snap: true},
   {frame: T.data4, amount: 0.12, snap: true},
-  {frame: T.pct5, amount: 0.1, snap: true},
+  {frame: T.pct5, amount: 0.14, snap: true},
   {frame: T.features5, amount: 0.06},
   {frame: T.group6, amount: 0.12, snap: true},
+  {frame: T.price7, amount: 0.14, snap: true},
   {frame: T.speak8, amount: 0.08},
 ];
 
@@ -86,20 +88,21 @@ const Pill: React.FC<{children: React.ReactNode; size?: number; dark?: boolean}>
 );
 
 /** Two groups of flats: the payoff question, used as the cold open and again in the story. */
-const TwoGroups: React.FC<{from: number; a: number; b: number; to: number; title: string; titleSize?: number}> = ({from, a, b, to, title, titleSize = 42}) => (
+const TwoGroups: React.FC<{from: number; a: number; b: number; to: number; title: string; titleSize: number}> = ({from, a, b, to, title, titleSize}) => (
   <Pop from={from} to={to} style={band} float={false}>
     <Pill size={titleSize}>{title}</Pill>
-    <div style={{display: 'flex', gap: 10, alignItems: 'center', marginTop: 12}}>
+    {/* the two groups stack, so each can be big enough to read at a glance */}
+    <div style={{display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'center', marginTop: 18}}>
       <Pop from={a} to={to} dir="left" float={false}>
-        <div style={{...H(27, C.cream, 3), whiteSpace: 'nowrap', background: `linear-gradient(180deg, #B4537F, ${C.maroon} 60%)`, padding: '14px 16px', borderRadius: 20, boxShadow: `0 9px 0 ${C.maroonDark}, 0 20px 30px rgba(0,0,0,0.45)`}}>
+        <div style={{...H(50, C.cream, 3), whiteSpace: 'nowrap', background: `linear-gradient(180deg, #B4537F, ${C.maroon} 60%)`, padding: '12px 34px', borderRadius: 22, boxShadow: `0 9px 0 ${C.maroonDark}, 0 20px 30px rgba(0,0,0,0.45)`}}>
           Buyers compete for
         </div>
       </Pop>
       <Pop from={b - 6} to={to} dir="none" float={false}>
-        <div style={H(40, C.cream, 4)}>or</div>
+        <div style={H(44, C.cream, 4)}>or</div>
       </Pop>
       <Pop from={b} to={to} dir="none" float={false}>
-        <div style={{...H(27, C.grey), whiteSpace: 'nowrap', background: C.glass, padding: '14px 16px', borderRadius: 20, boxShadow: `0 9px 0 ${C.creamEdge}, 0 20px 30px rgba(0,0,0,0.45)`}}>
+        <div style={{...H(50, C.grey), whiteSpace: 'nowrap', background: C.glass, padding: '12px 34px', borderRadius: 22, boxShadow: `0 9px 0 ${C.creamEdge}, 0 20px 30px rgba(0,0,0,0.45)`}}>
           Competing on price
         </div>
       </Pop>
@@ -181,7 +184,7 @@ const CTA: React.FC = () => {
   const frame = useCurrentFrame();
   const pulse = 1 + 0.035 * Math.sin((frame - T.speak8) / 4);
   return (
-    <Pop from={T.before8} to={T.c8.end} style={band} float={false}>
+    <Pop from={T.before8} to={TOTAL + 1} style={band} float={false}>
       <div style={{...H(34, C.cream, 3), marginBottom: 6}}>Before you upgrade</div>
       <div
         style={{
@@ -208,17 +211,14 @@ export const Video3: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
       </Sequence>
     ))}
     <AbsoluteFill style={{fontFamily: FONT}}>
-      <TwoGroups from={-14} a={Math.max(-6, T.buyers9 - 10)} b={T.competing9} to={T.c9.end} title="Which one is YOUR flat?" titleSize={56} />
+      <TwoGroups from={0} a={T.buyers9} b={T.competing9} to={T.c9.end} title="Which one is YOUR flat?" titleSize={56} />
       <MopNextYear />
       <MopWave />
       <PricesRose />
-      {/* Loop: the video ends on the same title it opens with, so the replay reads as one continuous sentence */}
-      <Pop from={T.which6} to={TOTAL + 30} style={band} float={false}>
-        <Pill size={56}>Which one is YOUR flat?</Pill>
-      </Pop>
+      <TwoGroups from={T.group6} a={T.c7.start + 8} b={at(7, 'competing')} to={T.c7.end} title="Which group is your flat in?" titleSize={47} />
       <CTA />
     </AbsoluteFill>
-    <Captions pages={captions.pages as CaptionPage[]} topFor={(clip) => (clip === 5 ? 1280 : clip === 4 ? 1330 : 1200)} calm quietAt={graphicOn} />
+    <Captions pages={captions.pages as CaptionPage[]} topFor={(clip) => (clip === 5 ? 1280 : 1200)} calm quietAt={graphicOn} />
     {SFX.map((s, i) => (
       <Sequence key={i} from={Math.max(0, s.frame)} durationInFrames={130} name={`sfx ${s.file}`}>
         <Audio src={staticFile(`sfx2/${s.file}.wav`)} volume={s.volume} />
@@ -226,7 +226,7 @@ export const Video3: React.FC<{showSafeZone: boolean}> = ({showSafeZone}) => (
     ))}
     <Audio
       src={staticFile('music/soft.mp3')}
-      volume={(f) => 0.28 * interpolate(f, [0, 8, TOTAL - 8, TOTAL], [0.6, 1, 1, 0.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+      volume={(f) => 0.28 * interpolate(f, [0, 12, TOTAL - 45, TOTAL - 1], [0.4, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
     />
     {showSafeZone ? <SafeZone /> : null}
   </AbsoluteFill>
