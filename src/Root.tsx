@@ -9,6 +9,7 @@ import {Video2Raw} from './video2raw/Video2Raw';
 import {Video2Cover} from './video2raw/Cover';
 import timeline3 from './video3/data/timeline.json';
 import {Video3} from './video3/Video3';
+import {Video3Cover} from './video3/Cover';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => (
@@ -41,5 +42,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Video2CoverGrid" component={Video2Cover} width={1080} height={1920} defaultProps={{showGrid: true}} />
     <Composition id="Video3" component={Video3} durationInFrames={timeline3.total} fps={timeline3.fps} width={1080} height={1920} defaultProps={{showSafeZone: false}} />
     <Composition id="Video3SafeZone" component={Video3} durationInFrames={timeline3.total} fps={timeline3.fps} width={1080} height={1920} defaultProps={{showSafeZone: true}} />
+    <Still id="Video3Cover" component={Video3Cover} width={1080} height={1920} defaultProps={{showGrid: false}} />
+    <Still id="Video3CoverGrid" component={Video3Cover} width={1080} height={1920} defaultProps={{showGrid: true}} />
   </>
 );

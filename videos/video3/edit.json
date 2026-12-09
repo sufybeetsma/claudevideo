@@ -1,5 +1,5 @@
 {
-  "_comment": "Video 3: MOP wave. Clip 9 is a cold-open hook lifted from clip 7 (the closing question), played first.",
+  "_comment": "Video 3: MOP wave. Built to loop: opens on the question (clip 7 as id 9) and ends on clip 6's setup line, so the replay completes the sentence.",
   "fps": 30,
   "transcript": "videos/video3/transcript.raw.json",
   "data_dir": "src/video3/data",
@@ -35,7 +35,7 @@
       "file": "7.mov",
       "in": 0.11,
       "out": 3.6,
-      "zoom": 1.08,
+      "zoom": 1.0,
       "cuts": []
     },
     {
@@ -44,7 +44,7 @@
       "file": "1.mov",
       "in": 1.4,
       "out": 8.14,
-      "zoom": 1.0,
+      "zoom": 1.12,
       "cuts": []
     },
     {
@@ -52,7 +52,7 @@
       "tx": "2",
       "file": "2.mov",
       "in": 1.04,
-      "out": 7.27,
+      "out": 5.12,
       "zoom": 1.0,
       "cuts": []
     },
@@ -62,8 +62,13 @@
       "file": "3.mov",
       "in": 0.5,
       "out": 4.9,
-      "zoom": 1.0,
-      "cuts": []
+      "zoom": 1.12,
+      "cuts": [
+        [
+          3.14,
+          3.33
+        ]
+      ]
     },
     {
       "id": 4,
@@ -83,8 +88,30 @@
       "zoom": 1.0,
       "cuts": [
         [
-          5.99,
+          5.97,
           6.18
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "tx": "8",
+      "file": "8.mov",
+      "in": 0.54,
+      "out": 8.15,
+      "zoom": 1.0,
+      "cuts": [
+        [
+          3.21,
+          3.31
+        ],
+        [
+          5.36,
+          5.49
+        ],
+        [
+          6.69,
+          7.07
         ]
       ]
     },
@@ -92,33 +119,10 @@
       "id": 6,
       "tx": "6",
       "file": "6.mov",
-      "in": 0.36,
-      "out": 6.12,
-      "zoom": 1.0,
+      "in": 3.1,
+      "out": 6.0,
+      "zoom": 1.12,
       "cuts": []
-    },
-    {
-      "id": 7,
-      "tx": "7",
-      "file": "7.mov",
-      "in": 0.11,
-      "out": 3.6,
-      "zoom": 1.0,
-      "cuts": []
-    },
-    {
-      "id": 8,
-      "tx": "8",
-      "file": "8.mov",
-      "in": 0.54,
-      "out": 8.6,
-      "zoom": 1.0,
-      "cuts": [
-        [
-          6.67,
-          7.02
-        ]
-      ]
     }
   ],
   "corrections": {
@@ -134,7 +138,9 @@
       "10": "",
       "11": "flats",
       "17": "15,000",
-      "18": ""
+      "18": "",
+      "13": "year.",
+      "14": ""
     },
     "3": {
       "1": "19,500",
