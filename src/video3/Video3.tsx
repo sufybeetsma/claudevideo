@@ -173,7 +173,7 @@ const PricesRose: React.FC = () => (
         </div>
       </div>
       <Pop from={T.trans5} to={T.so5} dir="left" float={false}>
-        <div style={{...H(32, C.ink), whiteSpace: 'nowrap'}}>▼ Transactions fell 4 months running</div>
+        <div style={{...H(32, C.ink), whiteSpace: 'nowrap', textAlign: 'left'}}>▼ Transactions fell<br />for the fourth month running</div>
       </Pop>
     </Card>
   </Pop>
