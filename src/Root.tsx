@@ -11,6 +11,7 @@ import timeline3 from './video3/data/timeline.json';
 import {Video3} from './video3/Video3';
 import {Video3Cover} from './video3/Cover';
 import {Video4, Video4Cover, V4_FRAMES} from './video4/Video4';
+import {Video5, Video5Cover, V5_FRAMES} from './video5/Video5';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => (
@@ -48,5 +49,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Video4" component={Video4} durationInFrames={V4_FRAMES} fps={30} width={1080} height={1920} />
     <Still id="Video4Cover" component={Video4Cover} width={1080} height={1920} defaultProps={{withText: true}} />
     <Still id="Video4CoverClean" component={Video4Cover} width={1080} height={1920} defaultProps={{withText: false}} />
+    <Composition id="Video5" component={Video5} durationInFrames={V5_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: true}} />
+    <Composition id="Video5NoMusic" component={Video5} durationInFrames={V5_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: false}} />
+    <Still id="Video5Cover" component={Video5Cover} width={1080} height={1920} />
   </>
 );
