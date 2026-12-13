@@ -12,6 +12,7 @@ import {Video3} from './video3/Video3';
 import {Video3Cover} from './video3/Cover';
 import {Video4, Video4Cover, V4_FRAMES} from './video4/Video4';
 import {Video5, Video5Cover, V5_FRAMES} from './video5/Video5';
+import {Video6, Video6Cover, V6_FRAMES} from './video6/Video6';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => (
@@ -52,5 +53,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Video5" component={Video5} durationInFrames={V5_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: true}} />
     <Composition id="Video5NoMusic" component={Video5} durationInFrames={V5_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: false}} />
     <Still id="Video5Cover" component={Video5Cover} width={1080} height={1920} />
+    <Composition id="Video6" component={Video6} durationInFrames={V6_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: true}} />
+    <Composition id="Video6NoMusic" component={Video6} durationInFrames={V6_FRAMES} fps={30} width={1080} height={1920} defaultProps={{music: false}} />
+    <Still id="Video6Cover" component={Video6Cover} width={1080} height={1920} />
   </>
 );
