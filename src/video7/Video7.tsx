@@ -80,40 +80,62 @@ export const Video7Cover: React.FC = () => (
 );
 
 /**
- * Video 7 (v2): the "snow three" layout from the user's reference, made brighter and in sync.
- * Three graded 1080x640 panels of the same view for the whole reel: couple on top, empty view in the middle,
- * kids at the bottom. Both groups walk in on the same beat (96 BPM bed). Panels slide in at the start and
- * all go out at the end.
+ * Video 7 (v2): the "snow three" layout. Top panel: the couple greeting; bottom panel: the kids waving;
+ * middle: the empty mountain view (IMG_1034). Both groups walk in on the same beat. Then the top panel goes
+ * out upward and the bottom one downward while the middle opens to full screen, where everyone walks in and
+ * comes together. Brighter grade, 96 BPM music bed.
  */
-export const V7B_FRAMES = 345;
-const BEAT = 30 * 60 / 96; // 18.75 frames
-const Panel: React.FC<{src: string; row: 0 | 1 | 2}> = ({src, row}) => {
+const T = 225; // 7.5s: top and bottom go out
+const OPEN = 20;
+const MID_Y = 900; // the middle panel shows rows 900-1540 of the full IMG_1034 frame
+export const V7B_FRAMES = 450;
+
+const Panel: React.FC<{src: string; row: 0 | 2}> = ({src, row}) => {
   const f = useCurrentFrame();
-  const dir = row === 1 ? 1 : -1;
-  const inX = interpolate(f, [row * 4, row * 4 + 14], [dir * 1100, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
-  const outX = interpolate(f, [V7B_FRAMES - 22 + row * 3, V7B_FRAMES - 6 + row * 3], [0, -dir * 1100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeIn});
+  const dir = row === 0 ? -1 : 1;
+  const inX = interpolate(f, [row * 2, row * 2 + 14], [-1100, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
+  const outY = interpolate(f, [T, T + OPEN], [0, dir * (H + 20)], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeIn});
   const top = row * H + (row === 0 ? 0 : GAP / 2);
-  const height = H - (row === 1 ? GAP : GAP / 2);
+  const height = H - GAP / 2;
+  if (f > T + OPEN + 2) return null;
   return (
-    <div style={{position: 'absolute', left: 0, width: 1080, top, height, overflow: 'hidden', transform: `translateX(${inX + outX}px)`}}>
+    <div style={{position: 'absolute', left: 0, width: 1080, top, height, overflow: 'hidden', transform: `translate(${inX}px, ${outY}px)`}}>
       <OffthreadVideo muted src={staticFile('video7/' + src)} style={{position: 'absolute', left: 0, width: 1080, height: 640, top: row === 0 ? 0 : -GAP / 2, objectFit: 'cover'}} />
+    </div>
+  );
+};
+
+const Middle: React.FC = () => {
+  const f = useCurrentFrame();
+  const inX = interpolate(f, [2, 16], [1100, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
+  const p = interpolate(f, [T, T + OPEN], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.bezier(0.45, 0, 0.2, 1)});
+  const winTop = interpolate(p, [0, 1], [H + GAP / 2, 0]);
+  const winBot = interpolate(p, [0, 1], [2 * H - GAP / 2, 1920]);
+  const shift = interpolate(p, [0, 1], [H - MID_Y, 0]); // keeps the picture steady while the window opens
+  const zoom = interpolate(f, [T + OPEN, V7B_FRAMES], [1, 1.35], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.bezier(0.33, 0, 0.3, 1)});
+  return (
+    <div style={{position: 'absolute', left: 0, width: 1080, top: winTop, height: winBot - winTop, overflow: 'hidden', transform: `translateX(${inX}px)`}}>
+      <OffthreadVideo
+        muted
+        src={staticFile('video7/midfull.mp4')}
+        style={{position: 'absolute', left: 0, width: 1080, height: 1920, top: shift - winTop, transformOrigin: '50% 72%', transform: `scale(${zoom})`}}
+      />
     </div>
   );
 };
 
 export const Video7Snow: React.FC<{music?: boolean}> = ({music = true}) => (
   <AbsoluteFill style={{background: '#fff'}}>
+    <Middle />
     <Panel src="ptop.mp4" row={0} />
-    <Panel src="pmid.mp4" row={1} />
     <Panel src="pbot.mp4" row={2} />
     {music ? (
-      <Audio src={staticFile('music/bed.mp3')} volume={(t) => interpolate(t, [0, 4, V7B_FRAMES - 24, V7B_FRAMES], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+      <Audio src={staticFile('music/bed.mp3')} volume={(t) => interpolate(t, [0, 4, V7B_FRAMES - 30, V7B_FRAMES], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
     ) : null}
   </AbsoluteFill>
 );
-void BEAT;
 
-/** Cover for the snow-three version: the panels at the bow, with the house stacked-block text. */
+/** Cover for the snow-three version: the panels mid-greeting, with the house stacked-block text. */
 export const Video7SnowCover: React.FC = () => (
   <AbsoluteFill>
     <Sequence from={-120}>
