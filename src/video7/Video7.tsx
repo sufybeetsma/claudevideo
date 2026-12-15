@@ -78,3 +78,47 @@ export const Video7Cover: React.FC = () => (
     <StackedBlocks centerY={470} fontSize={74} blocks={[{text: 'One view'}, {text: 'three moments', key: true}]} />
   </AbsoluteFill>
 );
+
+/**
+ * Video 7 (v2): the "snow three" layout from the user's reference, made brighter and in sync.
+ * Three graded 1080x640 panels of the same view for the whole reel: couple on top, empty view in the middle,
+ * kids at the bottom. Both groups walk in on the same beat (96 BPM bed). Panels slide in at the start and
+ * all go out at the end.
+ */
+export const V7B_FRAMES = 345;
+const BEAT = 30 * 60 / 96; // 18.75 frames
+const Panel: React.FC<{src: string; row: 0 | 1 | 2}> = ({src, row}) => {
+  const f = useCurrentFrame();
+  const dir = row === 1 ? 1 : -1;
+  const inX = interpolate(f, [row * 4, row * 4 + 14], [dir * 1100, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
+  const outX = interpolate(f, [V7B_FRAMES - 22 + row * 3, V7B_FRAMES - 6 + row * 3], [0, -dir * 1100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeIn});
+  const top = row * H + (row === 0 ? 0 : GAP / 2);
+  const height = H - (row === 1 ? GAP : GAP / 2);
+  return (
+    <div style={{position: 'absolute', left: 0, width: 1080, top, height, overflow: 'hidden', transform: `translateX(${inX + outX}px)`}}>
+      <OffthreadVideo muted src={staticFile('video7/' + src)} style={{position: 'absolute', left: 0, width: 1080, height: 640, top: row === 0 ? 0 : -GAP / 2, objectFit: 'cover'}} />
+    </div>
+  );
+};
+
+export const Video7Snow: React.FC<{music?: boolean}> = ({music = true}) => (
+  <AbsoluteFill style={{background: '#fff'}}>
+    <Panel src="ptop.mp4" row={0} />
+    <Panel src="pmid.mp4" row={1} />
+    <Panel src="pbot.mp4" row={2} />
+    {music ? (
+      <Audio src={staticFile('music/bed.mp3')} volume={(t) => interpolate(t, [0, 4, V7B_FRAMES - 24, V7B_FRAMES], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+    ) : null}
+  </AbsoluteFill>
+);
+void BEAT;
+
+/** Cover for the snow-three version: the panels at the bow, with the house stacked-block text. */
+export const Video7SnowCover: React.FC = () => (
+  <AbsoluteFill>
+    <Sequence from={-120}>
+      <Video7Snow music={false} />
+    </Sequence>
+    <StackedBlocks centerY={960} fontSize={74} blocks={[{text: 'One view'}, {text: 'three moments', key: true}]} />
+  </AbsoluteFill>
+);
